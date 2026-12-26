@@ -28,7 +28,7 @@ goi action `admin` vao `admin.php` cung domain. Mat khau admin chi
 luu bam `admin_pass_hash` trong `api_config.php` tren host, khong co
 mat khau mac dinh.
 
-Ban hien tai: `26.12-hieuungjar`, bundle `assets/index-6xzxwvwe.js` + CSS `assets/index-j3mrrc4x.css` (giu bundle cu cho may con cache). Day bundle+CSS len Pages truoc, roi moi upload ca 2 zip InfinityFree (index.html + PHP cung version). Ban nay lam lai hieu ung chieu 3 he Hoa/Loi/Thuy theo data ma nguon 12 Lord ban jar. Chi tiet o infinityfree/README.md.
+Ban hien tai: `26.12-hieuungjar2`, bundle `assets/index-bde5rbqx.js` + CSS `assets/index-j3mrrc4x.css` (giu bundle cu cho may con cache). Day bundle+CSS len Pages truoc, roi moi upload ca 2 zip InfinityFree (index.html + PHP cung version). Ban nay sua icon chieu sai ten va hieu ung tuyet chieu khong hien trong ban co (chi rung man hinh) cua ban 26.12-hieuungjar. Chi tiet o infinityfree/README.md.
 
 SEO 25/12: trang choi + `gioi-thieu.html`/`robots.txt`/`sitemap.xml`/
 `favicon.png`/`og-lord12.jpg` o `infinityfree/` (zip trang choi 7 file),
